@@ -1,0 +1,4 @@
+Welcome to the ten_east wiki!
+
+![XLJRRi8m37tlL_G7zWDxOZSaj4sJM7cElDGKIxcKND0guD-ND05AgLWVgkGSnpwsuyoi0-Ey50KgHwuhLnPDkI_AyBrimCm9HLss6wsGAIz_q8mehhrofcDwpGnQgb5nx4q-GNMLZl-Ir0wjquQvhaLR78jJi4Kcge3V15KWSM3xjLwZ8TNSs0LMf93VmZS9is7LGw_WC4CnKLQ7_OX0LL_WrV8ZeH9h0kQDwE5dhGM2IXHP1jpHBfsO2m](https://github.com/user-attachments/assets/f8109692-a51e-4fe7-a575-205638bce462)
+
